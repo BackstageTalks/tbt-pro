@@ -4,7 +4,7 @@
   "latest_odds_player1": 1.83333,
   "latest_odds_player2": 1.83333,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-11-29T11:04:19.154573+00:00",
+  "latest_snapshot_time_utc": "2026-11-30T12:24:30.944124+00:00",
   "opening_odds_player1": 1.83333,
   "opening_odds_player2": 1.83333,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Cesar Cruz",
   "player2": "Botond Nagy",
-  "snapshot_count": 1,
+  "snapshot_count": 2,
   "snapshots": [
     {
       "event_id": "17641588",
@@ -34,8 +34,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2026-11-29T19:10:00+00:00",
       "target_date": "2026-11-30"
+    },
+    {
+      "event_id": "17641588",
+      "event_key": "2026-11-30_botond-nagy_vs_cesar-cruz",
+      "hours_to_start": -16.49,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 1.83333,
+      "odds_player2": 1.83333,
+      "player1": "Cesar Cruz",
+      "player2": "Botond Nagy",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2026-11-30T12:24:30.944124+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2026-11-29T19:55:00+00:00",
+      "target_date": "2026-11-30"
     }
   ],
-  "start_time_utc": "2026-11-29T19:10:00+00:00",
-  "updated_at_utc": "2026-11-29T11:04:46.645292+00:00"
+  "start_time_utc": "2026-11-29T19:55:00+00:00",
+  "updated_at_utc": "2026-11-30T12:24:50.908766+00:00"
 }
