@@ -4,7 +4,7 @@
   "latest_odds_player1": 2.5,
   "latest_odds_player2": 1.5,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-12-18T08:53:09.442052+00:00",
+  "latest_snapshot_time_utc": "2026-12-18T16:31:26.988946+00:00",
   "opening_odds_player1": 2.5,
   "opening_odds_player2": 1.5,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Alice Tubello",
   "player2": "Sara Sorribes Tormo",
-  "snapshot_count": 3,
+  "snapshot_count": 4,
   "snapshots": [
     {
       "event_id": "17728214",
@@ -76,8 +76,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2026-12-17T16:55:00+00:00",
       "target_date": "2026-12-18"
+    },
+    {
+      "event_id": "17728214",
+      "event_key": "2026-12-18_alice-tubello_vs_sara-sorribes-tormo",
+      "hours_to_start": -23.61,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 2.5,
+      "odds_player2": 1.5,
+      "player1": "Alice Tubello",
+      "player2": "Sara Sorribes Tormo",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2026-12-18T16:31:26.988946+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2026-12-17T16:55:00+00:00",
+      "target_date": "2026-12-18"
     }
   ],
   "start_time_utc": "2026-12-17T16:55:00+00:00",
-  "updated_at_utc": "2026-12-18T08:53:27.528237+00:00"
+  "updated_at_utc": "2026-12-18T16:31:46.096373+00:00"
 }
