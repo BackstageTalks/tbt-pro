@@ -4,7 +4,7 @@
   "latest_odds_player1": 1.125,
   "latest_odds_player2": 5.5,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-12-19T19:59:37.843305+00:00",
+  "latest_snapshot_time_utc": "2026-12-20T08:47:27.297345+00:00",
   "opening_odds_player1": 1.125,
   "opening_odds_player2": 5.5,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Niels Ratiu",
   "player2": "Marcus Schoeman",
-  "snapshot_count": 2,
+  "snapshot_count": 3,
   "snapshots": [
     {
       "event_id": "17773870",
@@ -55,8 +55,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2026-12-20T14:30:00+00:00",
       "target_date": "2026-12-21"
+    },
+    {
+      "event_id": "17773870",
+      "event_key": "2026-12-21_marcus-schoeman_vs_niels-ratiu",
+      "hours_to_start": 4.71,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 1.125,
+      "odds_player2": 5.5,
+      "player1": "Niels Ratiu",
+      "player2": "Marcus Schoeman",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2026-12-20T08:47:27.297345+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2026-12-20T13:30:00+00:00",
+      "target_date": "2026-12-21"
     }
   ],
-  "start_time_utc": "2026-12-20T14:30:00+00:00",
-  "updated_at_utc": "2026-12-19T20:00:18.437590+00:00"
+  "start_time_utc": "2026-12-20T13:30:00+00:00",
+  "updated_at_utc": "2026-12-20T08:47:47.560425+00:00"
 }
