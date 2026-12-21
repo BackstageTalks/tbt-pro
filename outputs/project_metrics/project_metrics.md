@@ -1,22 +1,22 @@
 # BackstageTalks Project Development Metrics
 
-Generated: `2026-12-14T21:23:44+00:00`
+Generated: `2026-12-21T12:11:18+00:00`
 
 ## Customer-facing summary
 - Maintained source/config/docs files: **124**
 - Maintained source/config/docs lines: **51,915**
 - Estimated maintained code/config lines: **43,877**
-- Data/cache files tracked separately: **19,305**
-- Data/cache lines tracked separately: **13,115,265**
-- All tracked text files together: **19,429 files / 13,167,180 lines**
-- Git commits: **2751**
-- Latest commit: `296d0b3a6 2026-12-14 Update MARQ internal odds snapshots`
+- Data/cache files tracked separately: **19,953**
+- Data/cache lines tracked separately: **13,184,900**
+- All tracked text files together: **20,077 files / 13,236,815 lines**
+- Git commits: **2767**
+- Latest commit: `6a8f38bb7 2026-12-21 Update MARQ internal odds snapshots`
 
 ## By file type
 
 | Extension | Files | Lines | Code/config lines | Size KB |
 |---:|---:|---:|---:|---:|
-| `.json` | 19,290 | 13,072,850 | 13,072,849 | 362391.7 |
+| `.json` | 19,938 | 13,142,485 | 13,142,484 | 364766.0 |
 | `.csv` | 15 | 42,415 | 42,415 | 8556.5 |
 | `.py` | 103 | 48,561 | 40,960 | 2144.2 |
 | `.yml` | 18 | 3,227 | 2,810 | 118.1 |
@@ -29,7 +29,7 @@ Generated: `2026-12-14T21:23:44+00:00`
 | Directory | Files | Lines | Code/config lines |
 |---|---:|---:|---:|
 | `blinq` | 1,328 | 10,757,355 | 10,756,968 |
-| `data` | 17,970 | 1,996,033 | 1,996,033 |
+| `data` | 18,618 | 2,065,668 | 2,065,668 |
 | `thinq` | 42 | 370,335 | 369,466 |
 | `corq` | 37 | 26,519 | 22,228 |
 | `marq` | 7 | 7,045 | 5,878 |
