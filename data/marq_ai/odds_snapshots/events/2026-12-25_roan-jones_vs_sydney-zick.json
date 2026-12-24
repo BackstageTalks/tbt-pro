@@ -4,7 +4,7 @@
   "latest_odds_player1": 1.28571,
   "latest_odds_player2": 3.5,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-12-24T09:29:01.175891+00:00",
+  "latest_snapshot_time_utc": "2026-12-24T17:29:18.550224+00:00",
   "opening_odds_player1": 1.28571,
   "opening_odds_player2": 3.5,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Roan Jones",
   "player2": "Sydney Zick",
-  "snapshot_count": 2,
+  "snapshot_count": 3,
   "snapshots": [
     {
       "event_id": "17833591",
@@ -55,8 +55,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2026-12-24T14:00:00+00:00",
       "target_date": "2026-12-25"
+    },
+    {
+      "event_id": "17833591",
+      "event_key": "2026-12-25_roan-jones_vs_sydney-zick",
+      "hours_to_start": -3.32,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 1.28571,
+      "odds_player2": 3.5,
+      "player1": "Roan Jones",
+      "player2": "Sydney Zick",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2026-12-24T17:29:18.550224+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2026-12-24T14:09:57+00:00",
+      "target_date": "2026-12-25"
     }
   ],
-  "start_time_utc": "2026-12-24T14:00:00+00:00",
-  "updated_at_utc": "2026-12-24T09:29:19.831992+00:00"
+  "start_time_utc": "2026-12-24T14:09:57+00:00",
+  "updated_at_utc": "2026-12-24T17:29:38.378882+00:00"
 }
