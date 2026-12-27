@@ -4,7 +4,7 @@
   "latest_odds_player1": 1.44444,
   "latest_odds_player2": 2.75,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-12-26T16:41:59.124520+00:00",
+  "latest_snapshot_time_utc": "2026-12-27T09:30:50.931388+00:00",
   "opening_odds_player1": 1.44444,
   "opening_odds_player2": 2.75,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Poland",
   "player2": "Switzerland",
-  "snapshot_count": 4,
+  "snapshot_count": 5,
   "snapshots": [
     {
       "event_id": "17663746",
@@ -97,8 +97,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2027-01-01T09:00:00+00:00",
       "target_date": "2026-12-31"
+    },
+    {
+      "event_id": "17663746",
+      "event_key": "2026-12-31_poland_vs_switzerland",
+      "hours_to_start": 119.49,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 1.44444,
+      "odds_player2": 2.75,
+      "player1": "Poland",
+      "player2": "Switzerland",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2026-12-27T09:30:50.931388+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2027-01-01T09:00:00+00:00",
+      "target_date": "2026-12-31"
     }
   ],
   "start_time_utc": "2027-01-01T09:00:00+00:00",
-  "updated_at_utc": "2026-12-26T16:42:13.547717+00:00"
+  "updated_at_utc": "2026-12-27T09:31:10.158182+00:00"
 }
