@@ -4,7 +4,7 @@
   "latest_odds_player1": 1.11111,
   "latest_odds_player2": 6.5,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-12-28T21:12:33.215083+00:00",
+  "latest_snapshot_time_utc": "2026-12-29T10:05:44.448849+00:00",
   "opening_odds_player1": 1.11111,
   "opening_odds_player2": 6.5,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Carlos Alcaraz",
   "player2": "Lorenzo Musetti",
-  "snapshot_count": 2,
+  "snapshot_count": 3,
   "snapshots": [
     {
       "event_id": "17853045",
@@ -55,8 +55,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2026-12-28T16:50:00+00:00",
       "target_date": "2026-12-29"
+    },
+    {
+      "event_id": "17853045",
+      "event_key": "2026-12-29_carlos-alcaraz_vs_lorenzo-musetti",
+      "hours_to_start": -17.26,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 1.11111,
+      "odds_player2": 6.5,
+      "player1": "Carlos Alcaraz",
+      "player2": "Lorenzo Musetti",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2026-12-29T10:05:44.448849+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2026-12-28T16:50:00+00:00",
+      "target_date": "2026-12-29"
     }
   ],
   "start_time_utc": "2026-12-28T16:50:00+00:00",
-  "updated_at_utc": "2026-12-28T21:12:53.577454+00:00"
+  "updated_at_utc": "2026-12-29T10:05:46.895222+00:00"
 }

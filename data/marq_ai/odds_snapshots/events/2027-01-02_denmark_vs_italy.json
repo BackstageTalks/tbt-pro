@@ -4,7 +4,7 @@
   "latest_odds_player1": 2.3,
   "latest_odds_player2": 1.61538,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-12-28T21:12:33.215083+00:00",
+  "latest_snapshot_time_utc": "2026-12-29T10:05:44.448849+00:00",
   "opening_odds_player1": 2.3,
   "opening_odds_player2": 1.61538,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Italy",
   "player2": "Denmark",
-  "snapshot_count": 4,
+  "snapshot_count": 5,
   "snapshots": [
     {
       "event_id": "17663740",
@@ -97,8 +97,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2027-01-02T02:00:00+00:00",
       "target_date": "2027-01-02"
+    },
+    {
+      "event_id": "17663740",
+      "event_key": "2027-01-02_denmark_vs_italy",
+      "hours_to_start": 87.9,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 2.3,
+      "odds_player2": 1.61538,
+      "player1": "Italy",
+      "player2": "Denmark",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2026-12-29T10:05:44.448849+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2027-01-02T02:00:00+00:00",
+      "target_date": "2027-01-02"
     }
   ],
   "start_time_utc": "2027-01-02T02:00:00+00:00",
-  "updated_at_utc": "2026-12-28T21:13:19.989183+00:00"
+  "updated_at_utc": "2026-12-29T10:06:24.821558+00:00"
 }
