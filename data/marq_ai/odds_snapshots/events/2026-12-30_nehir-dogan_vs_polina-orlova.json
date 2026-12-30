@@ -4,7 +4,7 @@
   "latest_odds_player1": 1.72727,
   "latest_odds_player2": 2.0,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-12-29T18:19:50.381200+00:00",
+  "latest_snapshot_time_utc": "2026-12-30T09:56:46.009509+00:00",
   "opening_odds_player1": 1.72727,
   "opening_odds_player2": 2.0,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Polina Orlova",
   "player2": "Nehir Dogan",
-  "snapshot_count": 2,
+  "snapshot_count": 3,
   "snapshots": [
     {
       "event_id": "17856543",
@@ -55,8 +55,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2026-12-29T11:33:38+00:00",
       "target_date": "2026-12-30"
+    },
+    {
+      "event_id": "17856543",
+      "event_key": "2026-12-30_nehir-dogan_vs_polina-orlova",
+      "hours_to_start": -22.39,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 1.72727,
+      "odds_player2": 2.0,
+      "player1": "Polina Orlova",
+      "player2": "Nehir Dogan",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2026-12-30T09:56:46.009509+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2026-12-29T11:33:38+00:00",
+      "target_date": "2026-12-30"
     }
   ],
   "start_time_utc": "2026-12-29T11:33:38+00:00",
-  "updated_at_utc": "2026-12-29T18:20:13.486843+00:00"
+  "updated_at_utc": "2026-12-30T09:56:49.781664+00:00"
 }
