@@ -4,7 +4,7 @@
   "latest_odds_player1": 1.28571,
   "latest_odds_player2": 3.5,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2027-01-01T10:19:09.020664+00:00",
+  "latest_snapshot_time_utc": "2027-01-01T18:35:45.607922+00:00",
   "opening_odds_player1": 1.28571,
   "opening_odds_player2": 3.5,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Isabella Basson",
   "player2": "Marina Fuduric",
-  "snapshot_count": 3,
+  "snapshot_count": 4,
   "snapshots": [
     {
       "event_id": "17869395",
@@ -76,8 +76,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2026-12-31T17:00:00+00:00",
       "target_date": "2027-01-01"
+    },
+    {
+      "event_id": "17869395",
+      "event_key": "2027-01-01_isabella-basson_vs_marina-fuduric",
+      "hours_to_start": -25.6,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 1.28571,
+      "odds_player2": 3.5,
+      "player1": "Isabella Basson",
+      "player2": "Marina Fuduric",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2027-01-01T18:35:45.607922+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2026-12-31T17:00:00+00:00",
+      "target_date": "2027-01-01"
     }
   ],
   "start_time_utc": "2026-12-31T17:00:00+00:00",
-  "updated_at_utc": "2027-01-01T10:19:17.388054+00:00"
+  "updated_at_utc": "2027-01-01T18:36:04.067625+00:00"
 }
