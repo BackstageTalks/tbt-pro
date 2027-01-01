@@ -4,7 +4,7 @@
   "latest_odds_player1": 1.83333,
   "latest_odds_player2": 1.83333,
   "latest_provider_name": "bulk",
-  "latest_snapshot_time_utc": "2026-12-31T18:16:13.568030+00:00",
+  "latest_snapshot_time_utc": "2027-01-01T10:19:09.020664+00:00",
   "opening_odds_player1": 1.83333,
   "opening_odds_player2": 1.83333,
   "opening_provider_name": "bulk",
@@ -12,7 +12,7 @@
   "opening_source": "BULK_ODDS",
   "player1": "Evan Wen",
   "player2": "Jakob Gaudreau Barnes",
-  "snapshot_count": 2,
+  "snapshot_count": 3,
   "snapshots": [
     {
       "event_id": "17869443",
@@ -55,8 +55,29 @@
       "source": "TennisAPI_PRO",
       "start_time_utc": "2026-12-31T18:00:00+00:00",
       "target_date": "2027-01-01"
+    },
+    {
+      "event_id": "17869443",
+      "event_key": "2027-01-01_evan-wen_vs_jakob-gaudreau-barnes",
+      "hours_to_start": -15.9,
+      "initial_odds_player1": null,
+      "initial_odds_player2": null,
+      "market": "match_winner",
+      "odds_player1": 1.83333,
+      "odds_player2": 1.83333,
+      "player1": "Evan Wen",
+      "player2": "Jakob Gaudreau Barnes",
+      "provider_id": null,
+      "provider_name": "bulk",
+      "schema": "marq_internal_odds_snapshot_v1",
+      "snapshot_role": "CURRENT",
+      "snapshot_source": "BULK_ODDS",
+      "snapshot_time_utc": "2027-01-01T10:19:09.020664+00:00",
+      "source": "TennisAPI_PRO",
+      "start_time_utc": "2026-12-31T18:25:00+00:00",
+      "target_date": "2027-01-01"
     }
   ],
-  "start_time_utc": "2026-12-31T18:00:00+00:00",
-  "updated_at_utc": "2026-12-31T18:16:48.179739+00:00"
+  "start_time_utc": "2026-12-31T18:25:00+00:00",
+  "updated_at_utc": "2027-01-01T10:19:19.539085+00:00"
 }
